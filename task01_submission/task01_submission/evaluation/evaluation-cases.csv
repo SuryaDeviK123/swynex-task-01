@@ -1,0 +1,4 @@
+evaluation_id,case_type,input_description,expected_behavior,synthetic
+EVAL-001,normal,Use supplied practice-data.csv,Accept all 24 valid records and preserve their fields,No
+EVAL-002,empty_input,Empty CSV content,Reject input and report that it is empty,Yes
+EVAL-003,constraint_violation,CSV containing a duplicate document_id,Reject input and identify the duplicate ID,Yes

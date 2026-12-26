@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal supplied practice input,Accept 24 records with all required fields and unique IDs.,ACCEPTED: 24 records; 24 unique document IDs; required fields populated.,PASS,evidence/validation-run.txt; T01
+T02,Empty input (synthetic fixture),Reject empty input with a clear message.,REJECTED: input is empty.,PASS,evidence/validation-run.txt; T02
+T03,Duplicate document_id (synthetic fixture),Reject duplicate document_id with a clear message.,REJECTED: duplicate document_id DOCUMENT-0001 at CSV row 26.,PASS,evidence/validation-run.txt; T03

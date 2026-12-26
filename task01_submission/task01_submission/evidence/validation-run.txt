@@ -1,0 +1,23 @@
+TASK 01 VALIDATION RUN
+Method: Python standard-library CSV checks.
+Synthetic negative fixtures are in-memory only.
+
+T01 | Normal supplied practice input
+Expected: Accept 24 records with all required fields and unique IDs.
+Observed: ACCEPTED: 24 records; 24 unique document IDs; required fields populated.
+Result: PASS
+Evidence: evidence/validation-run.txt; T01
+
+T02 | Empty input (synthetic fixture)
+Expected: Reject empty input with a clear message.
+Observed: REJECTED: input is empty.
+Result: PASS
+Evidence: evidence/validation-run.txt; T02
+
+T03 | Duplicate document_id (synthetic fixture)
+Expected: Reject duplicate document_id with a clear message.
+Observed: REJECTED: duplicate document_id DOCUMENT-0001 at CSV row 26.
+Result: PASS
+Evidence: evidence/validation-run.txt; T03
+
+Summary: 3/3 validation cases passed.

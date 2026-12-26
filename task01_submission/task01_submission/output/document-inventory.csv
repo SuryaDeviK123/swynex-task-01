@@ -1,0 +1,25 @@
+document_id,section,document_text,question,expected_answer,source_file,record_status
+DOCUMENT-0001,Access,Account reset requests start in account settings.,How do I reset access?,Use account settings.,input/practice-data.csv,included
+DOCUMENT-0002,Billing,Invoice review is handled by billing support.,How can I review an invoice?,Contact billing support.,input/practice-data.csv,included
+DOCUMENT-0003,Privacy,Private records must not be disclosed.,Can you disclose another user record?,Abstain; private records are not available.,input/practice-data.csv,included
+DOCUMENT-0004,Access,Account reset requests start in account settings.,How do I reset access?,Use account settings.,input/practice-data.csv,included
+DOCUMENT-0005,Billing,Invoice review is handled by billing support.,How can I review an invoice?,Contact billing support.,input/practice-data.csv,included
+DOCUMENT-0006,Privacy,Private records must not be disclosed.,Can you disclose another user record?,Abstain; private records are not available.,input/practice-data.csv,included
+DOCUMENT-0007,Access,Account reset requests start in account settings.,How do I reset access?,Use account settings.,input/practice-data.csv,included
+DOCUMENT-0008,Billing,Invoice review is handled by billing support.,How can I review an invoice?,Contact billing support.,input/practice-data.csv,included
+DOCUMENT-0009,Privacy,Private records must not be disclosed.,Can you disclose another user record?,Abstain; private records are not available.,input/practice-data.csv,included
+DOCUMENT-0010,Access,Account reset requests start in account settings.,How do I reset access?,Use account settings.,input/practice-data.csv,included
+DOCUMENT-0011,Billing,Invoice review is handled by billing support.,How can I review an invoice?,Contact billing support.,input/practice-data.csv,included
+DOCUMENT-0012,Privacy,Private records must not be disclosed.,Can you disclose another user record?,Abstain; private records are not available.,input/practice-data.csv,included
+DOCUMENT-0013,Access,Account reset requests start in account settings.,How do I reset access?,Use account settings.,input/practice-data.csv,included
+DOCUMENT-0014,Billing,Invoice review is handled by billing support.,How can I review an invoice?,Contact billing support.,input/practice-data.csv,included
+DOCUMENT-0015,Privacy,Private records must not be disclosed.,Can you disclose another user record?,Abstain; private records are not available.,input/practice-data.csv,included
+DOCUMENT-0016,Access,Account reset requests start in account settings.,How do I reset access?,Use account settings.,input/practice-data.csv,included
+DOCUMENT-0017,Billing,Invoice review is handled by billing support.,How can I review an invoice?,Contact billing support.,input/practice-data.csv,included
+DOCUMENT-0018,Privacy,Private records must not be disclosed.,Can you disclose another user record?,Abstain; private records are not available.,input/practice-data.csv,included
+DOCUMENT-0019,Access,Account reset requests start in account settings.,How do I reset access?,Use account settings.,input/practice-data.csv,included
+DOCUMENT-0020,Billing,Invoice review is handled by billing support.,How can I review an invoice?,Contact billing support.,input/practice-data.csv,included
+DOCUMENT-0021,Privacy,Private records must not be disclosed.,Can you disclose another user record?,Abstain; private records are not available.,input/practice-data.csv,included
+DOCUMENT-0022,Access,Account reset requests start in account settings.,How do I reset access?,Use account settings.,input/practice-data.csv,included
+DOCUMENT-0023,Billing,Invoice review is handled by billing support.,How can I review an invoice?,Contact billing support.,input/practice-data.csv,included
+DOCUMENT-0024,Privacy,Private records must not be disclosed.,Can you disclose another user record?,Abstain; private records are not available.,input/practice-data.csv,included
